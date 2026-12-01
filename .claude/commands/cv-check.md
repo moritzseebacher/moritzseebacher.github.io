@@ -25,7 +25,7 @@ says, and whether it still agrees with the website.
 | Build | Output | References section |
 |---|---|---|
 | `.\build.ps1 core` | `pdf\Seebacher_CV.pdf` | **Yes** — the four letter writers with email addresses |
-| `.\build.ps1 web` | the dated `CV_Academic_*.pdf` in this repo root | **Yes** — the same PDF |
+| `.\build.ps1 web` | `CV_Academic_Moritz_Seebacher_English.pdf` (stable name, overwritten) in this repo root | **Yes** — the same PDF |
 
 Since 16 September 2026 the two are one document: all four letter writers agreed to be listed
 publicly, so the References section is on the website copy too. The page itself lists no

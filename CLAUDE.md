@@ -88,7 +88,7 @@ moseeb98.github.io/
 ├── Seebacher-Moritz_2023_7_ret_pass_format.jpg    # Profile photo (served from root)
 ├── Seebacher_Career_Effects_Online_Social_Networks.pdf  # Job market paper (stable filename)
 ├── Multidimensional_Skills_LinkedIn_IZA_DP17896.pdf     # Working paper PDF (stable filename)
-└── CV_Academic_Moritz_Seebacher_MM_YY_English.pdf  # CV (built from LaTeX, served from root)
+└── CV_Academic_Moritz_Seebacher_English.pdf  # CV (built from LaTeX, stable filename since 1 Dec 2026)
 ```
 
 ## Architecture
@@ -209,7 +209,11 @@ the job market material. One source produces two PDFs:
 | Build | Output | Carries the referees? |
 |---|---|---|
 | `.\build.ps1 core` | `pdf\Seebacher_CV.pdf` | **Yes** — sent with applications and to the letter writers |
-| `.\build.ps1 web` | the dated `CV_Academic_*.pdf` in this repo root | **Yes** — the same PDF under the dated name |
+| `.\build.ps1 web` | `CV_Academic_Moritz_Seebacher_English.pdf` in this repo root | **Yes** — the same PDF under the stable name |
+
+**The website CV filename is stable** (since 1 December 2026), like the job market paper's: every
+update overwrites the same file, because the URL is entered on EJME and other portals. Never
+date it again.
 
 **Since 16 September 2026 the two copies are the same document.** All four letter writers
 agreed to be listed publicly, so the References section (names, affiliations, email addresses)
